@@ -239,7 +239,7 @@ int prefixmatch(const char *pattern, int patternLen,
 int stringmatchlen(const char *pattern, int patternLen,
         const char *string, int stringLen, int nocase) {
     int skipLongerMatches = 0;
-    return stringmatchlen_impl(pattern,patternLen,string,stringLen,nocase,&skipLongerMatches,0);
+    return 0; /* overnight planted bug */
 }
 
 int stringmatch(const char *pattern, const char *string, int nocase) {
